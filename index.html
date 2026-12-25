@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050816">
+  <meta name="description" content="致陈君琳的圣诞树与横屏回忆，徐健凯敬献。">
+  <meta name="author" content="Made with love">
+  <title>致陈君琳 · 圣诞快乐</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎄</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <script>
+    if (window.innerHeight > window.innerWidth * 1.06) {
+      document.body.classList.add("force-landscape");
+    }
+  </script>
+  <audio id="bgMusic" loop preload="auto"></audio>
+  <input id="musicInput" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg,.aac" hidden>
+
+  <main>
+    <section class="tree-page landscape-page" id="treePage" aria-labelledby="heroTitle">
+      <iframe id="treeFrame" src="tree.html" title="来自 GitHub 的星光圣诞树"></iframe>
+
+      <header class="global-controls" aria-label="场景控制">
+        <div class="music-group">
+          <button class="music-control" id="musicToggle" type="button" aria-pressed="false" aria-label="播放背景音乐">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 18V5l10-2v13M9 9l10-2M9 18a3 3 0 1 1-3-3h3m10 1a3 3 0 1 1-3-3h3"/>
+            </svg>
+            <span id="musicLabel">圣诞旋律</span>
+            <i aria-hidden="true"></i>
+          </button>
+          <button class="music-pick" id="musicPick" type="button" aria-label="选择《圣诞星》音频" title="选择《圣诞星》音频">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 16V3m-5 5 5-5 5 5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="palette" id="palette" role="group" aria-label="切换圣诞树配色">
+          <button class="palette-dot active" type="button" data-light="rose" aria-label="玫瑰粉配色" aria-pressed="true"></button>
+          <button class="palette-dot" type="button" data-light="white" aria-label="雪白配色" aria-pressed="false"></button>
+          <button class="palette-dot" type="button" data-light="blue" aria-label="冰蓝配色" aria-pressed="false"></button>
+        </div>
+      </header>
+
+      <div class="opening" id="opening">
+        <div class="opening-stars" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="opening-copy">
+          <p class="opening-en">Merry Christmas</p>
+          <h1 id="heroTitle" aria-label="致陈君琳圣诞快乐">
+            <span>致陈君琳</span>
+            <strong>圣诞快乐</strong>
+          </h1>
+          <p class="opening-note">把这一夜的星光，全都送给陈君琳</p>
+          <button class="ignite-button" id="igniteTree" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2c.7 4.4 2.5 6.7 7 7.3-4.4 1-6.4 3.2-7 7.7-.8-4.5-2.7-6.8-7-7.7 4.3-.7 6.3-3 7-7.3Z"/>
+              <path d="M19 16c.3 2 1.2 3 3 3.1-1.8.4-2.7 1.4-3 3.2-.3-1.8-1.2-2.8-3-3.2 1.8-.1 2.7-1.1 3-3.1Z"/>
+            </svg>
+            <span>点亮圣诞树</span>
+          </button>
+          <p class="opening-signature">徐健凯 敬献</p>
+        </div>
+      </div>
+
+      <button class="next-cue tree-next" id="toHands" type="button" aria-label="翻到下一页">
+        <span>下一页</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"/>
+        </svg>
+      </button>
+    </section>
+
+    <section class="hands-page landscape-page" id="handsPage" aria-labelledby="handsTitle">
+      <header class="photo-page-heading">
+        <p class="kicker">OUR HANDS · 25 DEC 2026</p>
+        <h2 id="handsTitle">两只手靠在一起，<br><em>冬天就有了温度。</em></h2>
+      </header>
+      <figure class="hands-wide" id="handsPhoto">
+        <img src="assets/hands.jpg" alt="两只手靠近，用红色线条画出爱心的照片">
+      </figure>
+      <button class="page-next" id="toLetter" type="button" aria-label="下一页">
+        <span>下一页</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+    </section>
+
+    <section class="letter-page landscape-page" id="letterPage" aria-labelledby="storyTitle">
+      <article class="letter-only">
+        <p class="kicker">TO CHEN JUNLIN</p>
+        <h2 id="storyTitle">把冬天写进掌心，<br><em>把你写进未来。</em></h2>
+        <p class="story-from">徐健凯 敬献</p>
+        <div class="letter-copy">
+          <p>陈君琳：</p>
+          <p>
+            圣诞树会亮，雪会停，烟花也会散场。<br>
+            可我想陪在你身边这件事，不会。
+          </p>
+          <blockquote>
+            我不只想要今晚的星光，<br>
+            还想参与你以后每一个平常的清晨和傍晚。
+          </blockquote>
+          <p>
+            愿你学业有成，一步一个脚印，收获自己期待的结果。
+          </p>
+          <p class="life-wish">
+            也别给自己太大压力。认真努力的时候全力以赴，生活的时候自在享受，
+            把每一个过程都过成自己喜欢的样子。
+          </p>
+          <p class="wish">
+            愿你的每次笑，都刚好被我看见；<br>
+            愿我们的以后，比今晚更亮。
+          </p>
+          <p class="signature-name">徐健凯</p>
+        </div>
+      </article>
+      <button class="page-next" id="toGallery" type="button" aria-label="翻到照片页">
+        <span>下一页</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+    </section>
+
+    <section class="gallery-page landscape-page" id="galleryPage" aria-labelledby="galleryTitle">
+      <header class="gallery-header">
+        <div>
+          <p class="kicker">LITTLE MOMENTS · BIG LOVE</p>
+          <h2 id="galleryTitle">关于你，<br><em>每一帧都值得收藏。</em></h2>
+        </div>
+        <div class="gallery-counter" aria-live="polite">
+          <span id="galleryCurrent">01</span>
+          <i></i>
+          <span>21</span>
+        </div>
+      </header>
+
+      <div class="memory-reel" id="memoryReel" tabindex="0" aria-label="横向滑动的照片长廊">
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="纳尼？可爱犯规也要有个限度。">
+            <img src="assets/memory-01.jpg" alt="陈君琳做可爱鬼脸的照片" loading="lazy">
+          </button>
+          <figcaption><span>01</span><p>纳尼？可爱犯规也要有个限度。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="你随便一个表情，都够我开心很久。">
+            <img src="assets/memory-02.jpg" alt="陈君琳在车里比手势的照片" loading="lazy">
+          </button>
+          <figcaption><span>02</span><p>你随便一个表情，都够我开心很久。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="安静站在那里的你，也闪闪发光。">
+            <img src="assets/memory-03.jpg" alt="陈君琳站在门边看镜头的照片" loading="lazy">
+          </button>
+          <figcaption><span>03</span><p>安静站在那里的你，也闪闪发光。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="想把可可爱爱的你，偷偷藏进口袋。">
+            <img src="assets/memory-04.jpg" alt="陈君琳戴猫耳特效的照片" loading="lazy">
+          </button>
+          <figcaption><span>04</span><p>想把可可爱爱的你，偷偷藏进口袋。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="每一个平凡瞬间，因为是你才特别。">
+            <img src="assets/memory-05.jpg" alt="陈君琳裹着被子的照片" loading="lazy">
+          </button>
+          <figcaption><span>05</span><p>每一个平凡瞬间，因为是你才特别。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="夜色很好，而你比夜色更温柔。">
+            <img src="assets/memory-06.jpg" alt="陈君琳在夜色里的照片" loading="lazy">
+          </button>
+          <figcaption><span>06</span><p>夜色很好，而你比夜色更温柔。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="想记住你的每一个小表情。">
+            <img src="assets/memory-07.jpg" alt="陈君琳靠近镜头的照片" loading="lazy">
+          </button>
+          <figcaption><span>07</span><p>想记住你的每一个小表情。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="你的可爱，连毛绒玩具都比不过。">
+            <img src="assets/memory-08.jpg" alt="手捧着白色毛绒玩偶的照片" loading="lazy">
+          </button>
+          <figcaption><span>08</span><p>你的可爱，连毛绒玩具都比不过。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="生活奇奇怪怪，你一直可可爱爱。">
+            <img src="assets/memory-09.jpg" alt="陈君琳泡泡滤镜的搞怪照片" loading="lazy">
+          </button>
+          <figcaption><span>09</span><p>生活奇奇怪怪，你一直可可爱爱。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="想和你把普通日子，过成甜甜的纪念日。">
+            <img src="assets/memory-10.jpg" alt="白色毛绒玩具放在床上的照片" loading="lazy">
+          </button>
+          <figcaption><span>10</span><p>想和你把普通日子，过成甜甜的纪念日。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="手腕上的小幸运，也想和你一人一半。">
+            <img src="assets/memory-11.jpg" alt="手腕上戴着手链的照片" loading="lazy">
+          </button>
+          <figcaption><span>11</span><p>手腕上的小幸运，也想和你一人一半。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="粉色蝴蝶结和你，都是今天的甜度来源。">
+            <img src="assets/memory-12.jpg" alt="陈君琳戴猫耳和粉色蝴蝶结的照片" loading="lazy">
+          </button>
+          <figcaption><span>12</span><p>粉色蝴蝶结和你，都是今天的甜度来源。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="风很轻，阳光很好，你也是。">
+            <img src="assets/memory-13.jpg" alt="陈君琳在户外穿粉色衣服的照片" loading="lazy">
+          </button>
+          <figcaption><span>13</span><p>风很轻，阳光很好，你也是。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="想把你每一个安静又可爱的瞬间都收藏。">
+            <img src="assets/memory-14.jpg" alt="陈君琳穿粉色上衣在室内的照片" loading="lazy">
+          </button>
+          <figcaption><span>14</span><p>想把你每一个安静又可爱的瞬间都收藏。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="抱着喜欢的东西，也抱着我全部的偏爱。">
+            <img src="assets/memory-15.jpg" alt="陈君琳抱着白色毛绒玩偶的可爱照片" loading="lazy">
+          </button>
+          <figcaption><span>15</span><p>抱着喜欢的东西，也抱着我全部的偏爱。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="海风路过的时候，也把我的喜欢吹向你。">
+            <img src="assets/memory-16.jpg" alt="陈君琳在海边的照片" loading="lazy">
+          </button>
+          <figcaption><span>16</span><p>海风路过的时候，也把我的喜欢吹向你。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="灯光落在你脸上，刚好是我最喜欢的样子。">
+            <img src="assets/memory-17.jpg" alt="陈君琳在暖色灯光下比手势的照片" loading="lazy">
+          </button>
+          <figcaption><span>17</span><p>灯光落在你脸上，刚好是我最喜欢的样子。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="没有特别的事，只想一直看着你。">
+            <img src="assets/memory-18.png" alt="陈君琳戴耳机靠近镜头的照片" loading="lazy">
+          </button>
+          <figcaption><span>18</span><p>没有特别的事，只想一直看着你。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="你一笑，冬天就暖了。">
+            <img src="assets/portrait-pink.jpg" alt="陈君琳笑着托腮的照片" loading="lazy">
+          </button>
+          <figcaption><span>19</span><p>你一笑，冬天就暖了。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="每一个普通日子，都想和你一起纪念。">
+            <img src="assets/portrait-door.jpg" alt="陈君琳站在门边微笑的照片" loading="lazy">
+          </button>
+          <figcaption><span>20</span><p>每一个普通日子，都想和你一起纪念。</p></figcaption>
+        </figure>
+
+        <figure class="reel-card">
+          <button type="button" class="reel-photo" data-caption="愿望很多，最贪心的是你一直在。">
+            <img src="assets/portrait-close.jpg" alt="陈君琳靠近镜头的笑脸" loading="lazy">
+          </button>
+          <figcaption><span>21</span><p>愿望很多，最贪心的是你一直在。</p></figcaption>
+        </figure>
+      </div>
+
+      <div class="reel-controls">
+        <button id="reelPrev" type="button" aria-label="上一张照片">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div class="reel-progress"><i id="reelProgress"></i></div>
+        <button id="reelNext" type="button" aria-label="下一张照片">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <footer class="gallery-footer">
+        <p>Merry Christmas</p>
+        <span>陈君琳 · 徐健凯 敬献 · 愿往后每一个冬天都有我陪你。</span>
+        <a href="#treePage">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+          回到圣诞树
+        </a>
+      </footer>
+    </section>
+
+    <div class="photo-dialog" id="photoDialog" role="dialog" aria-modal="true" aria-label="照片预览" hidden>
+      <div class="photo-dialog-card">
+        <button class="dialog-close" id="dialogClose" type="button" aria-label="关闭照片预览">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+        <img id="dialogImage" alt="">
+        <p id="dialogCaption"></p>
+      </div>
+    </div>
+
+    <p class="music-note" id="musicNote" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
